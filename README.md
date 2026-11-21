@@ -2,6 +2,19 @@
 
 ## Operational Case Studies
 
+### Inter-VLAN SSH Connectivity Troubleshooting
+
+Investigated an SSH connectivity failure between segmented
+networks in a Proxmox and Ubuntu environment.
+
+Validated VM configuration, Linux networking, SSH availability,
+and firewall enforcement. Identified the blocking UniFi
+zone-based firewall policy and restored authorized access
+while preserving default-deny segmentation.
+
+[Read the complete case study](docs/case-studies/inter-vlan-ssh-troubleshooting.md)
+
+
 ### Linux Mint Wi-Fi Recovery
 
 Diagnosed and resolved a persistent Broadcom Wi-Fi failure involving NetworkManager, kernel authentication events, incomplete driver capabilities, DKMS compilation, GRUB rollback, and Debian package recovery.
