@@ -2,6 +2,22 @@
 
 ## Operational Case Studies
 
+### Linux DNS Resolution Failure Following Infrastructure Migration
+
+Diagnosed a host-level DNS resolution failure in an Ubuntu
+environment running containerized Pi-hole and Unbound services.
+
+Isolated obsolete DNS assignments and Docker macvlan
+connectivity constraints through targeted resolver testing,
+network inspection and configuration analysis.
+
+Restored DNS resolution and HTTPS connectivity using a
+validated, rollback-protected Netplan change without
+rebooting the server or restarting its DNS containers.
+
+[Read the complete case study](docs/case-studies/linux-dns-resolution-troubleshooting.md)
+
+
 ### Inter-VLAN SSH Connectivity Troubleshooting
 
 Investigated an SSH connectivity failure between segmented
