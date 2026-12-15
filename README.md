@@ -2,6 +2,22 @@
 
 ## Operational Case Studies
 
+### Active Directory Workstation Enrollment Troubleshooting
+
+Investigated Windows workstation domain enrollment issues
+in a virtualized Microsoft enterprise training environment.
+
+Validated Active Directory DNS discovery, LDAP and Kerberos
+connectivity, Windows Time synchronization, and domain
+administrator authentication.
+
+Successfully joined the workstation to the domain and
+verified computer trust and domain-based time synchronization
+after restarting.
+
+[Read the complete case study](docs/case-studies/active-directory-domain-join-troubleshooting.md)
+
+
 ### Linux DNS Resolution Failure Following Infrastructure Migration
 
 Diagnosed a host-level DNS resolution failure in an Ubuntu
@@ -310,6 +326,11 @@ Demonstrates:
 
 ### Systems
 
+* Windows Server
+* Windows 11 Enterprise
+* Active Directory Domain Services
+* PowerShell
+* Windows Time Service
 * Proxmox VE
 * Linux
 * LXC
@@ -352,6 +373,12 @@ Demonstrates:
 
 This environment demonstrates practical experience with:
 
+* Windows workstation domain enrollment
+* Active Directory administration (guided lab)
+* Domain authentication troubleshooting
+* Windows Time Service configuration
+* PowerShell remote administration
+* Computer secure channel validation
 * infrastructure architecture
 * network engineering
 * Linux systems administration
